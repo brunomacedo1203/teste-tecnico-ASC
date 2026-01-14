@@ -4,7 +4,7 @@ Aplicação console simples para processar uma lista fixa de pessoas e exibir in
 
 ## Requisitos
 
-- .NET SDK 6+ (feito/testado com .NET 8)
+- .NET SDK 8+ (enunciado permite .NET 6+)
 
 ## Como executar
 
