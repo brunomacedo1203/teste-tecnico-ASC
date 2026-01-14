@@ -61,8 +61,8 @@ Sugestão dentro de `TesteTecnico.Console/`:
 - `Services/PeopleProcessor.cs` (regras e cálculos)
 - `Program.cs` (orquestração e prints)
 
-- [ ] Criar pastas e arquivos
-- [ ] Manter `Program.cs` simples (sem virar “tudo no Main”)
+- [x] Criar pastas e arquivos
+- [x] Manter `Program.cs` simples (sem virar “tudo no Main”)
 
 ### Commit
 ```bash
