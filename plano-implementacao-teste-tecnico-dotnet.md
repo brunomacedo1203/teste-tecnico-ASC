@@ -79,7 +79,7 @@ Requisitos:
 - `Age` (int)
 - Construtor `Person(string name, int age)`
 
-- [ ] Criar `Models/Person.cs`
+- [x] Criar `Models/Person.cs`
 
 ### Commit
 ```bash
