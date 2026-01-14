@@ -28,3 +28,4 @@ var statistics = PeopleProcessor.CalculateStatistics(people);
 Console.WriteLine($"Média de idade: {statistics.AverageAge:0.0}");
 Console.WriteLine($"Pessoa mais nova: {statistics.Youngest.Name} ({statistics.Youngest.Age})");
 Console.WriteLine($"Pessoa mais velha: {statistics.Oldest.Name} ({statistics.Oldest.Age})");
+Console.WriteLine($"Quantidade de menores de idade: {statistics.UnderageCount}");

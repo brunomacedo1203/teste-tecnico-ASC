@@ -17,12 +17,18 @@ public static class PeopleProcessor
         }
 
         var ageSum = 0;
+        var underageCount = 0;
         var youngest = people[0];
         var oldest = people[0];
 
         foreach (var person in people)
         {
             ageSum += person.Age;
+
+            if (person.Age < 18)
+            {
+                underageCount++;
+            }
 
             if (person.Age < youngest.Age)
             {
@@ -36,8 +42,8 @@ public static class PeopleProcessor
         }
 
         var averageAge = (double)ageSum / people.Count;
-        return new PeopleStatistics(averageAge, youngest, oldest);
+        return new PeopleStatistics(averageAge, youngest, oldest, underageCount);
     }
 }
 
-public sealed record PeopleStatistics(double AverageAge, Person Youngest, Person Oldest);
+public sealed record PeopleStatistics(double AverageAge, Person Youngest, Person Oldest, int UnderageCount);
