@@ -14,3 +14,6 @@ plano-implementacao-teste-tecnico-dotnet.md
 .DS_Store
 *.user
 *.suo
+
+# Test files / attachments (not part of delivery)
+*.pdf
