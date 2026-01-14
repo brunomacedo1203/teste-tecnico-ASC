@@ -1,6 +1,15 @@
 bin/
 obj/
 
+# Dotnet CLI artifacts (when DOTNET_CLI_HOME points to repo)
+.dotnet/
+.nuget/
+.templateengine/
+.local/
+
+# Local planning docs
+plano-implementacao-teste-tecnico-dotnet.md
+
 # IDE/OS noise
 .DS_Store
 *.user
