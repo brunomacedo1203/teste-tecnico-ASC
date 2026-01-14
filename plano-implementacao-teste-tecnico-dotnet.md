@@ -119,7 +119,7 @@ git commit -m "feat: list all people in console output"
 
 Você pode usar `Where(p => p.Age >= 18)`.
 
-- [ ] Exibir apenas maiores de idade
+- [x] Exibir apenas maiores de idade
 
 ### Commit
 ```bash

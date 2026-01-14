@@ -14,3 +14,10 @@ foreach (var person in people)
 {
     Console.WriteLine($"- {person.Name} ({person.Age})");
 }
+
+Console.WriteLine();
+Console.WriteLine("Maiores de idade:");
+foreach (var person in people.Where(p => p.Age >= 18))
+{
+    Console.WriteLine($"- {person.Name}");
+}
