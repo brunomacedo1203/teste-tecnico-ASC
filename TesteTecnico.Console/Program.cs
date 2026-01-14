@@ -8,3 +8,9 @@ var people = new List<Person>
     new Person("Diana", 15),
     new Person("Eduardo", 45),
 };
+
+Console.WriteLine("Lista de pessoas:");
+foreach (var person in people)
+{
+    Console.WriteLine($"- {person.Name} ({person.Age})");
+}

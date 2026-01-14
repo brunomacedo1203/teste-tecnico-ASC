@@ -105,7 +105,7 @@ git commit -m "feat: add in-memory people seed list"
 
 ## 5. Implementar listagem de pessoas (print simples)
 
-- [ ] Mostrar todas as pessoas no console (`Nome (idade)`)
+- [x] Mostrar todas as pessoas no console (`Nome (idade)`)
 
 ### Commit
 ```bash
