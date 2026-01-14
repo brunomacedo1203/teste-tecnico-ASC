@@ -1,0 +1,14 @@
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/bin/Debug/net8.0/TesteTecnico.Console
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/bin/Debug/net8.0/TesteTecnico.Console.deps.json
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/bin/Debug/net8.0/TesteTecnico.Console.runtimeconfig.json
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/bin/Debug/net8.0/TesteTecnico.Console.dll
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/bin/Debug/net8.0/TesteTecnico.Console.pdb
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/obj/Debug/net8.0/TesteTecnico.Console.GeneratedMSBuildEditorConfig.editorconfig
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/obj/Debug/net8.0/TesteTecnico.Console.AssemblyInfoInputs.cache
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/obj/Debug/net8.0/TesteTecnico.Console.AssemblyInfo.cs
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/obj/Debug/net8.0/TesteTecnico.Console.csproj.CoreCompileInputs.cache
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/obj/Debug/net8.0/TesteTecnico.Console.dll
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/obj/Debug/net8.0/refint/TesteTecnico.Console.dll
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/obj/Debug/net8.0/TesteTecnico.Console.pdb
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/obj/Debug/net8.0/TesteTecnico.Console.genruntimeconfig.cache
+/home/bruno/projetos/teste-tecnico-ASC/TesteTecnico.Console/obj/Debug/net8.0/ref/TesteTecnico.Console.dll
