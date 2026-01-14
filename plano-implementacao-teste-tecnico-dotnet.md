@@ -93,7 +93,7 @@ git commit -m "feat: add Person model"
 
 Requisito: lista fixa no código (sem input do usuário, sem arquivo, sem DB).
 
-- [ ] Em `Program.cs`, declarar `var people = new List<Person> { ... }` conforme enunciado.
+- [x] Em `Program.cs`, declarar `var people = new List<Person> { ... }` conforme enunciado.
 
 ### Commit
 ```bash
