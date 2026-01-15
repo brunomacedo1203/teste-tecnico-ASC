@@ -1,6 +1,6 @@
 # Teste Técnico — Estágio C# / .NET
 
-Aplicação console para processar uma lista de pessoas e calcular informações usando lógica manual (sem atalhos do LINQ).
+Aplicação console para processar uma lista de pessoas e calcular informações como maiores de idade, média de idade, pessoa mais velha e mais nova.
 
 ---
 
@@ -32,16 +32,16 @@ dotnet run
 
 ✅ Lista fixa de pessoas em memória (`Person`)  
 ✅ Listagem de todas as pessoas  
-✅ Filtro de maiores de idade (18+)  
+✅ Filtro de maiores de idade (18+) - único local onde usei LINQ  
 ✅ Cálculos manuais de:
   - Média de idade
-  - Pessoa mais velha  
   - Pessoa mais nova
-✅ Contagem de menores de idade
+  - Pessoa mais velha  
+  - Contagem de menores de idade
 
 ---
 
-## “Raciocínio e Decisões de Implementação
+## Raciocínio e Decisões de Implementação
 
 Organizei o projeto em três camadas simples:
 
@@ -65,7 +65,7 @@ Toda a lógica usa apenas `foreach`, variáveis acumuladoras e condicionais, sem
 
 ## Uso de IA
 
-**Utilização de IA como ferramenta de apoio.**
+**Sim, utilizei IA como ferramenta de apoio.**
 
 **ChatGPT:**
 - Planejar a estrutura do projeto (Models/Services/Program)
@@ -85,32 +85,12 @@ Toda a lógica usa apenas `foreach`, variáveis acumuladoras e condicionais, sem
 - Validação da configuração do sistema (execução local, build, run e verificação da saída no console)
 - Testes e ajustes do código
 
-**Compreensão e observações finais:**
-Todos os arquivos do projeto, especialmente os algoritmos, foram revisados por mim.
+**Compreensão:**
+Todos os arquivos do projeto, especialmente os algoritmos, foram revisados por mim. Compreendo completamente a lógica implementada usando `foreach`, acumuladores e condicionais, sem uso de funções prontas do LINQ como `Max`, `Min` ou `Average`.
 
 ---
+## Saída do Programa
 
-## Exemplo de Saída
+Resultado da execução com `dotnet run`:
 
-```
-Lista de pessoas:
-- Ana (22)
-- Bruno (17)
-- Carlos (30)
-- Diana (15)
-- Eduardo (45)
-
-Maiores de idade:
-- Ana
-- Carlos
-- Eduardo
-
-Estatísticas:
-Média de idade: 25.8
-Pessoa mais velha: Eduardo (45)
-Pessoa mais nova: Diana (15)
-
-Quantidade de menores de idade: 2
-```
-
----
+![Saída do terminal](docs/saida-terminal.png)
