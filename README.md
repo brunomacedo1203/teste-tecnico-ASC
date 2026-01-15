@@ -35,8 +35,8 @@ dotnet run
 ✅ Filtro de maiores de idade (18+)  
 ✅ Cálculos manuais de:
   - Média de idade
-  - Pessoa mais nova
   - Pessoa mais velha  
+  - Pessoa mais nova
 ✅ Contagem de menores de idade
 
 ---
@@ -105,9 +105,11 @@ Maiores de idade:
 - Carlos
 - Eduardo
 
+Estatísticas:
 Média de idade: 25.8
-Pessoa mais nova: Diana (15)
 Pessoa mais velha: Eduardo (45)
+Pessoa mais nova: Diana (15)
+
 Quantidade de menores de idade: 2
 ```
 
