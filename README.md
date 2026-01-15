@@ -1,6 +1,6 @@
 # Teste Técnico — Estágio C# / .NET
 
-Aplicação console para processar uma lista de pessoas e calcular informações como maiores de idade, média de idade, pessoa mais velha e mais nova.
+Aplicação console para processar uma lista de pessoas e calcular informações como: maiores de idade, média de idade, pessoa mais velha e mais nova.
 
 ---
 
@@ -37,7 +37,7 @@ dotnet run
   - Média de idade
   - Pessoa mais nova
   - Pessoa mais velha  
-  - Contagem de menores de idade
+✅ Contagem de menores de idade
 
 ---
 
@@ -49,7 +49,7 @@ Organizei o projeto em três camadas simples:
 2. **Service (`PeopleProcessor`)**: toda a lógica de processamento
 3. **Program**: coordenação e exibição dos resultados
 
-### Como implementei os cálculos manuais:
+### Como implementei os cálculos:
 
 Os cálculos estão implementados em `TesteTecnico.Console/Services/PeopleProcessor.cs` utilizando:
 
@@ -64,8 +64,7 @@ Toda a lógica usa apenas `foreach`, variáveis acumuladoras e condicionais, sem
 ---
 
 ## Uso de IA
-
-**Sim, utilizei IA como ferramenta de apoio.**
+**Utilizei IA como ferramenta de apoio da seguinte forma:**
 
 **ChatGPT:**
 - Planejar a estrutura do projeto (Models/Services/Program)
@@ -86,7 +85,7 @@ Toda a lógica usa apenas `foreach`, variáveis acumuladoras e condicionais, sem
 - Testes e ajustes do código
 
 **Compreensão:**
-Todos os arquivos do projeto, especialmente os algoritmos, foram revisados por mim. Compreendo completamente a lógica implementada usando `foreach`, acumuladores e condicionais, sem uso de funções prontas do LINQ como `Max`, `Min` ou `Average`.
+Todos os arquivos do projeto, especialmente os algoritmos, foram revisados e testados manualmente por mim.
 
 ---
 ## Saída do Programa
