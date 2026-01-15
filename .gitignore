@@ -7,13 +7,8 @@ obj/
 .templateengine/
 .local/
 
-# Local planning docs
-plano-implementacao-teste-tecnico-dotnet.md
-
 # IDE/OS noise
 .DS_Store
 *.user
 *.suo
 
-# Test files / attachments (not part of delivery)
-*.pdf
